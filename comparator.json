@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos182.erdos_182"
+  ],
+  "definition_names": [
+    "Erdos182.ContainsRegularSubgraph",
+    "Erdos182.IsRegularSubgraphFree",
+    "Erdos182.regularSubgraphFreeGraphs",
+    "Erdos182.regularExtremalNumber",
+    "Erdos182.logLog"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
